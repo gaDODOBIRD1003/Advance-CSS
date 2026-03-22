@@ -1,0 +1,71 @@
+body{
+    background-color: rgb(0, 0, 0);
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+}
+
+div, p{
+    border: 1px solid white;
+    padding: 10px;
+    margin: 10px;
+}
+
+a[href]{
+    color: blue;
+}
+
+a[target] {
+    color: green;
+}
+
+a[target="_blank"] {
+    font-weight: bold;
+}
+
+p[class~="highlight"] {
+    background-color: yellow;
+    color: black;
+}
+
+a[href^="https://"] {
+    text-decoration: underline;
+}
+
+a[href$=".php"] {
+    color: red;
+}
+
+a[href*="google"]{
+    font-style: italic;
+}
+button:hover{
+    background-color: lightblue;
+}
+button:active{
+    background-color:orange;
+}
+input:focus{
+    border: 2px solid red;
+}
+
+a:visited{
+    color: purple;
+}
+
+p:empty{
+    border: 2px dashed red;
+}
+
+p::before{
+    content: ">> ";
+}
+p::after{
+    content: " <<";
+}
